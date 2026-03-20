@@ -1,0 +1,17 @@
+D:\ООП\Vetka_A\Vetka_A\bin\Debug\Vetka_A.exe.config
+D:\ООП\Vetka_A\Vetka_A\bin\Debug\Vetka_A.exe
+D:\ООП\Vetka_A\Vetka_A\bin\Debug\Vetka_A.pdb
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\WpfMvvmLab.csproj.AssemblyReference.cache
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\MainWindow.g.cs
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\App.g.cs
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\Vetka_A_MarkupCompile.cache
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\Vetka_A_MarkupCompile.lref
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\MainWindow.baml
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\Vetka_A.g.resources
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\Vetka_A.Properties.Resources.resources
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\WpfMvvmLab.csproj.GenerateResource.cache
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\WpfMvvmLab.csproj.CoreCompileInputs.cache
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\Vetka_A.exe
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\Vetka_A.pdb
+D:\ООП\Vetka_A\Vetka_A\obj\Debug\Vetka_A.exe.config

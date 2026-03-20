@@ -1,0 +1,9 @@
+﻿<Application x:Class="OOP_Lab1_Nekrasov_Daniil_B.PIN.AI._2416.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:OOP_Lab1_Nekrasov_Daniil_B.PIN.AI._2416"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>

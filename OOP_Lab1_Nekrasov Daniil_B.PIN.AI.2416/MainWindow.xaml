@@ -1,0 +1,102 @@
+﻿<Window x:Class="WpfMvvmLab.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfMvvmLab.ViewModels"
+        xmlns:vm="clr-namespace:WpfMvvmLab.ViewModels"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+
+    <Window.DataContext>
+        <vm:MainViewModel/>
+    </Window.DataContext>
+
+    <Grid>
+        <TabControl>
+            <TabItem Header="Привязка по умолчанию">
+                <StackPanel Margin="10">
+                    <TextBlock Text="Редактируйте текст:"/>
+                    <TextBox Text="{Binding InputText, UpdateSourceTrigger=PropertyChanged}" Margin="0,5"/>
+                    <TextBlock Text="{Binding InputText}" Background="LightGray" Padding="5"/>
+                </StackPanel>
+            </TabItem>
+
+            <TabItem Header="Односторонние привязки">
+                <StackPanel Margin="10">
+                    <TextBlock Text="Прямая привязка (Slider -> TextBlock):" FontWeight="Bold"/>
+                    <Slider x:Name="MySlider" Minimum="0" Maximum="100" Margin="0,5"/>
+                    <TextBlock Text="{Binding ElementName=MySlider, Path=Value, StringFormat='Значение: {0:F0}'}"/>
+
+                    <TextBlock Text="Через ViewModel (OneWay):" FontWeight="Bold" Margin="0,15,0,0"/>
+                    <Slider Value="{Binding SliderValue}" Minimum="0" Maximum="100" Margin="0,5"/>
+                    <TextBlock Text="{Binding SliderValue, StringFormat='VM Value: {0:F0}'}"/>
+                </StackPanel>
+            </TabItem>
+
+            <TabItem Header="Двухсторонняя привязка">
+                <StackPanel Margin="10">
+                    <TextBox Text="{Binding TwoWayText, UpdateSourceTrigger=PropertyChanged}" Margin="0,5"/>
+                    <TextBlock Text="{Binding TwoWayText}" FontWeight="Bold"/>
+                    <Button Content="Сбросить через VM" Command="{Binding ResetTwoWayCommand}" Margin="0,10"/>
+                </StackPanel>
+            </TabItem>
+
+            <TabItem Header="Одноразовая привязка">
+                <StackPanel Margin="10">
+                    <TextBlock Text="OneTime (не обновляется):" FontWeight="Bold" Margin="0,0,0,5"/>
+                    <TextBlock Text="{Binding OneTimeText, Mode=OneTime}" 
+                   Background="LightCoral" Padding="5" FontSize="16"/>
+
+                    <TextBlock Text="Обычная привязка (обновляется):" FontWeight="Bold" Margin="0,15,0,5"/>
+                    <TextBlock Text="{Binding OneTimeText}" 
+                   Background="LightGreen" Padding="5" FontSize="16"/>
+
+                    <Button Content="Изменить текст в VM" 
+                Command="{Binding ChangeOneTimeCommand}" 
+                Margin="0,15,0,0" Padding="10,5"/>
+
+                    <TextBlock Text="Нажмите кнопку: красный блок останется прежним, зеленый изменится." 
+                   FontStyle="Italic" Margin="0,10,0,0" TextWrapping="Wrap"/>
+                </StackPanel>
+            </TabItem>
+
+            <TabItem Header="Триггеры">
+                <StackPanel Margin="10">
+                    <TextBlock Text="Наведите мышь на прямоугольник ниже:" Margin="0,5"/>
+
+                    <Border Width="200" Height="50" CornerRadius="5" Cursor="Hand">
+                        <Border.Style>
+                            <Style TargetType="Border">
+                                <Setter Property="Background" Value="LightGray"/>
+                                <Style.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter Property="Background" Value="LightGreen"/>
+                                    </Trigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Border.Style>
+                        <TextBlock Text="Наведи на меня" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Border>
+
+                    <TextBlock Text="Data Trigger (Галочка управляет видимостью):" Margin="0,15,0,5"/>
+                    <CheckBox Content="Показать скрытый текст" IsChecked="{Binding IsCheckedExample}" Margin="0,5"/>
+
+                    <TextBlock Text="Я появился!" Padding="5" FontSize="16">
+                        <TextBlock.Style>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="Visibility" Value="Collapsed"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding IsCheckedExample}" Value="True">
+                                        <Setter Property="Visibility" Value="Visible"/>
+                                        <Setter Property="Foreground" Value="Blue"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </TextBlock.Style>
+                    </TextBlock>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

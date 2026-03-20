@@ -1,0 +1,35 @@
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\WpfMvvmLab.csproj.AssemblyReference.cache
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\WpfMvvmLab.csproj.SuggestedBindingRedirects.cache
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416.exe.config
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\MainWindow.g.cs
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\App.g.cs
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416_MarkupCompile.cache
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416_MarkupCompile.lref
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416.exe.config
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416.exe
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416.pdb
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\CommunityToolkit.Mvvm.dll
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Buffers.dll
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.ComponentModel.Annotations.dll
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Memory.dll
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Numerics.Vectors.dll
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\CommunityToolkit.Mvvm.xml
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Buffers.xml
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Memory.xml
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Numerics.Vectors.xml
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\MainWindow.baml
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416.g.resources
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\OOP_Lab1_Nekrasov_Daniil_B.PIN.AI._2416.Properties.Resources.resources
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\WpfMvvmLab.csproj.GenerateResource.cache
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\WpfMvvmLab.GeneratedMSBuildEditorConfig.editorconfig
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\WpfMvvmLab.csproj.CoreCompileInputs.cache
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\WpfMvvmLab.csproj.Up2Date
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416.exe
+D:\ООП\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416\obj\Debug\OOP_Lab1_Nekrasov Daniil_B.PIN.AI.2416.pdb
